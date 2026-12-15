@@ -1,0 +1,50 @@
+media:
+  input: images
+  output: images
+
+content:
+  - name: content
+    label: Website Text & Images
+    type: file
+    path: data/content.json
+    fields:
+      - name: hero
+        label: Hero Section
+        type: object
+        fields:
+          - name: title
+            label: Main Title
+            type: string
+          - name: subtitle
+            label: Subtitle
+            type: text
+          - name: image
+            label: Hero Image
+            type: image
+      - name: about
+        label: About Section
+        type: object
+        fields:
+          - name: heading
+            label: Heading
+            type: string
+          - name: body
+            label: Body Text
+            type: text
+          - name: image
+            label: About Image
+            type: image
+      - name: projects
+        label: Projects
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Project Title
+            type: string
+          - name: description
+            label: Description
+            type: text
+          - name: image
+            label: Project Image
+            type: image
