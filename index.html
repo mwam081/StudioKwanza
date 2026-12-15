@@ -1,0 +1,1242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Studio Kwanza — Intemporal Craftsmanship, Shaped for Exceptional Spaces</title>
+<meta name="description" content="Studio Kwanza crafts exceptional ceramic vessels, architectural planters, and sculptural objects for distinguished properties and contemporary spaces.">
+
+<!-- Favicon (SVG) -->
+<link rel="icon" type="image/png" href="images/logo.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="on-hero-view">
+
+<!-- ========== HEADER ========== -->
+<header>
+  <div class="nav-container">
+    <a href="#home" onclick="switchView('home')" class="brand-logo" aria-label="Studio Kwanza Home">
+      <img src="images/logo.png" alt="Studio Kwanza" class="brand-logo-symbol">
+      <div class="brand-logo-text">
+        <span class="logo-studio">STUDIO</span>
+        <span class="logo-kwanza">KWANZA</span>
+      </div>
+    </a>
+
+    <nav class="nav-links">
+      <a href="#home" onclick="switchView('home')" class="nav-item active" id="nav-home">Home</a>
+      <div class="nav-dropdown">
+        <a href="#collections" onclick="switchView('collections')" class="nav-item" id="nav-collections" aria-haspopup="true">Collections<span class="nav-caret" aria-hidden="true"></span></a>
+        <div class="nav-dropdown-panel" role="menu" aria-label="Collections">
+          <div class="nav-dropdown-list">
+            <button type="button" class="nav-dropdown-link" role="menuitem" data-nav-collection="bigfive" onclick="openCollectionFromNav('bigfive')">Big Five Collection</button>
+            <button type="button" class="nav-dropdown-link" role="menuitem" data-nav-collection="giza" onclick="openCollectionFromNav('giza')">The Iconic Giza</button>
+            <button type="button" class="nav-dropdown-link" role="menuitem" data-nav-collection="pottery" onclick="openCollectionFromNav('pottery')">Architectural Pottery</button>
+            <button type="button" class="nav-dropdown-link" role="menuitem" data-nav-collection="beadworks" onclick="openCollectionFromNav('beadworks')">Beadworks Edition</button>
+            <button type="button" class="nav-dropdown-link" role="menuitem" data-nav-collection="mila" onclick="openCollectionFromNav('mila')">Mila 350 Series</button>
+            <button type="button" class="nav-dropdown-link" role="menuitem" data-nav-collection="lamps" onclick="openCollectionFromNav('lamps')">Lamps &amp; Lighting</button>
+            <button type="button" class="nav-dropdown-link" role="menuitem" data-nav-collection="stools" onclick="openCollectionFromNav('stools')">Stools, Side Tables &amp; Bench</button>
+          </div>
+        </div>
+      </div>
+      <div class="nav-dropdown">
+        <a href="#about" onclick="switchView('about')" class="nav-item" id="nav-about" aria-haspopup="true">About Us<span class="nav-caret" aria-hidden="true"></span></a>
+        <div class="nav-dropdown-panel" role="menu" aria-label="About Us">
+          <div class="nav-dropdown-list">
+            <button type="button" class="nav-dropdown-link" role="menuitem" data-nav-about="story" onclick="openAboutFromNav('story')">Our Story</button>
+            <button type="button" class="nav-dropdown-link" role="menuitem" data-nav-about="space" onclick="openAboutFromNav('space')">We Craft the Space</button>
+            <button type="button" class="nav-dropdown-link" role="menuitem" data-nav-about="ambition" onclick="openAboutFromNav('ambition')">Ambition &amp; Values</button>
+            <button type="button" class="nav-dropdown-link" role="menuitem" data-nav-about="difference" onclick="openAboutFromNav('difference')">What Makes Us Different?</button>
+            <button type="button" class="nav-dropdown-link" role="menuitem" data-nav-about="sustainability" onclick="openAboutFromNav('sustainability')">Collegiality &amp; Sustainability</button>
+          </div>
+        </div>
+      </div>
+      <a href="#contact" onclick="switchView('contact')" class="nav-item" id="nav-contact">Contact &amp; Atelier</a>
+    </nav>
+
+    <div style="display:flex;align-items:center;gap:16px;">
+      <button onclick="openModal('Trade Specification & CAD Spec Book')" class="btn-trade-spec">
+        <span>TRADE &amp; SPEC</span><span>↗</span>
+      </button>
+      <button class="mobile-menu-toggle" onclick="toggleMobileNav()" aria-label="Toggle navigation">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile drawer -->
+<div id="mobileDrawer">
+  <div class="mobile-links">
+    <a href="#home" onclick="switchView('home'); toggleMobileNav();">Home</a>
+    <a href="#collections" onclick="switchView('collections'); toggleMobileNav();">Collections</a>
+    <div class="mobile-collection-list">
+      <button type="button" data-nav-collection="bigfive" onclick="openCollectionFromNav('bigfive')">Big Five Collection</button>
+      <button type="button" data-nav-collection="giza" onclick="openCollectionFromNav('giza')">The Iconic Giza</button>
+      <button type="button" data-nav-collection="pottery" onclick="openCollectionFromNav('pottery')">Architectural Pottery</button>
+      <button type="button" data-nav-collection="beadworks" onclick="openCollectionFromNav('beadworks')">Beadworks Edition</button>
+      <button type="button" data-nav-collection="mila" onclick="openCollectionFromNav('mila')">Mila 350 Series</button>
+      <button type="button" data-nav-collection="lamps" onclick="openCollectionFromNav('lamps')">Lamps &amp; Lighting</button>
+      <button type="button" data-nav-collection="stools" onclick="openCollectionFromNav('stools')">Stools, Side Tables &amp; Bench</button>
+    </div>
+    <a href="#about" onclick="switchView('about'); toggleMobileNav();">About Us</a>
+    <div class="mobile-collection-list">
+      <button type="button" data-nav-about="story" onclick="openAboutFromNav('story')">Our Story</button>
+      <button type="button" data-nav-about="space" onclick="openAboutFromNav('space')">We Craft the Space</button>
+      <button type="button" data-nav-about="ambition" onclick="openAboutFromNav('ambition')">Ambition &amp; Values</button>
+      <button type="button" data-nav-about="difference" onclick="openAboutFromNav('difference')">What Makes Us Different?</button>
+      <button type="button" data-nav-about="sustainability" onclick="openAboutFromNav('sustainability')">Collegiality &amp; Sustainability</button>
+    </div>
+    <a href="#contact" onclick="switchView('contact'); toggleMobileNav();">Contact &amp; Atelier</a>
+  </div>
+  <div style="padding-top:24px;border-top:1px solid var(--border-subtle);">
+    <button onclick="toggleMobileNav(); openModal('Architectural Spec Book');" class="btn-primary" style="width:100%;justify-content:center;">
+      Trade &amp; Spec Enquiry ↗
+    </button>
+  </div>
+</div>
+
+<!-- ========== HOME (hero only) ========== -->
+<main id="view-home" class="page-view active">
+  <div class="hero-slideshow" id="homeHeroSlideshow" aria-hidden="true">
+    <!-- Slide 1: tree & scattered claypots (your inline base64) -->
+    <div class="hero-slide active" style="background-image:url('images/hero-01.jpg');background-position:center 60%;"></div>
+    <div class="hero-slide" style="background-image:url('images/hero-02.jpg');"></div>
+    <div class="hero-slide" style="background-image:url('images/hero-03.jpg');"></div>
+    <div class="hero-slide" style="background-image:url('images/hero-04.jpg');"></div>
+    <div class="hero-slide" style="background-image:url('images/hero-05.jpg');"></div>
+    <div class="hero-slide" style="background-image:url('images/hero-06.jpg');"></div>
+    <div class="hero-slide" style="background-image:url('images/hero-07.jpg');background-position:62% center;"></div>
+    <div class="hero-motion-overlay"></div>
+  </div>
+
+  <div class="hero-bottom-content">
+    <div class="hero-bottom-inner-content">
+      <h1 class="hero-single-line">Crafting the Space</h1>
+    </div>
+  </div>
+
+  <div class="hero-slide-dots" id="heroDots"></div>
+</main>
+
+<!-- ========== ABOUT ========== -->
+<main id="view-about" class="page-view">
+  <section class="about-hero" id="aboutHeroSlideshow">
+    <img src="images/about-hero.jpg" alt="Studio Kwanza pottery from above" class="about-hero-img active" style="object-position:center center;">
+    <div class="hero-motion-overlay"></div>
+    <div class="about-hero-content">
+      <h1 class="about-hero-title">Driven by craftsmanship &amp; creativity</h1>
+    </div>
+  </section>
+  <!-- About cards (stage 1) -->
+  <section id="aboutCards" class="about-cards-section">
+    <div class="carousel-wrap">
+      <div class="carousel-stage">
+        <button class="carousel-arrow carousel-arrow--prev" onclick="aboutPrev()" aria-label="Previous"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg></button>
+        <div class="carousel-track" id="aboutTrack">
+      <article class="carousel-card about-card" onclick="openAboutPanel('story')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openAboutPanel('story');}" tabindex="0" role="link">
+        <div class="carousel-media"><img src="images/about-story.jpg" data-about-img="story" alt="Our Story"></div>
+        <div class="carousel-body">
+          <h3 class="carousel-title">Our Story</h3>
+          <p class="carousel-copy">A family-owned, artisanal and innovative Kenyan pottery studio designing timeless clay pieces that preserve our heritage.</p>
+        </div>
+      </article>
+      <article class="carousel-card about-card" onclick="openAboutPanel('space')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openAboutPanel('space');}" tabindex="0" role="link">
+        <div class="carousel-media"><img src="images/about-space.jpg" data-about-img="space" alt="We Craft the Space"></div>
+        <div class="carousel-body">
+          <h3 class="carousel-title">We Craft the Space</h3>
+          <p class="carousel-copy">Exceptional clay pieces shaped for memorable experiences in courtyards, lobbies, terraces, gardens and interiors.</p>
+        </div>
+      </article>
+      <article class="carousel-card about-card" onclick="openAboutPanel('ambition')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openAboutPanel('ambition');}" tabindex="0" role="link">
+        <div class="carousel-media"><img src="images/about-ambition.jpg" data-about-img="ambition" alt="Ambition & Values"></div>
+        <div class="carousel-body">
+          <h3 class="carousel-title">Ambition &amp; Values</h3>
+          <p class="carousel-copy">Nurturing craftsmanship, an innovative spirit and the creative inspiration of our people.</p>
+        </div>
+      </article>
+      <article class="carousel-card about-card" onclick="openAboutPanel('difference')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openAboutPanel('difference');}" tabindex="0" role="link">
+        <div class="carousel-media"><img src="images/about-difference.jpg" data-about-img="difference" alt="What Makes Us Different?"></div>
+        <div class="carousel-body">
+          <h3 class="carousel-title">What Makes Us Different?</h3>
+          <p class="carousel-copy">Where editorial luxury, architectural design and artisanal craftsmanship meet.</p>
+        </div>
+      </article>
+      <article class="carousel-card about-card" onclick="openAboutPanel('sustainability')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openAboutPanel('sustainability');}" tabindex="0" role="link">
+        <div class="carousel-media"><img src="images/about-sustainability.jpg" data-about-img="sustainability" alt="Collegiality & Sustainability"></div>
+        <div class="carousel-body">
+          <h3 class="carousel-title">Collegiality &amp; Sustainability</h3>
+          <p class="carousel-copy">Locally sourced clay, respectful firing practices and a collegial studio culture.</p>
+        </div>
+      </article>
+        </div>
+        <button class="carousel-arrow carousel-arrow--next" onclick="aboutNext()" aria-label="Next"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button>
+      </div>
+      <div class="carousel-controls carousel-controls--bottom">
+        <div class="carousel-dots" id="aboutDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about-panel-section" id="aboutDetail">
+    <div class="about-detail-head"><a href="#about" class="collection-back" onclick="event.preventDefault();closeAboutPanel();">← All about us</a></div>
+    <div class="about-panel" id="panel-story">
+      <div class="about-panel-text">
+        <div class="about-panel-eyebrow">Our Story</div>
+        <h2 class="about-panel-title">Driven by craftsmanship &amp; creativity.</h2>
+        <p class="about-panel-copy">Studio Kwanza is a family-owned, artisanal and innovative Kenyan pottery studio. We design timeless and durable clay pieces that preserve our unique heritage, developing exceptional skills and producing objects intended to last for generations.</p>
+        <p class="about-panel-copy">Every vessel that leaves the atelier carries the hand of its maker — the rhythm of the wheel, the warmth of the kiln, and the living memory of the earth it came from.</p>
+      </div>
+      <div class="about-panel-media">
+        <img src="images/about-story.jpg" alt="Studio Kwanza craftsmanship" loading="lazy" style="object-position:center 80%;">
+      </div>
+    </div>
+
+    <div class="about-panel" id="panel-space">
+      <div class="about-panel-text">
+        <h2 class="about-panel-title">We Craft the Space</h2>
+        <p class="about-panel-copy">Studio Kwanza does not simply produce pots. We create exceptional clay pieces intended to shape memorable experiences in sophisticated spaces — courtyards, lobbies, terraces, gardens and interiors designed with intention.</p>
+        <p class="about-panel-copy">The relationship between object and environment is central to our practice: proportion, material, and architectural gesture working as one.</p>
+      </div>
+      <div class="about-panel-media">
+        <img src="images/about-space.jpg" alt="Vessels in architectural settings" loading="lazy" style="height:auto;object-fit:contain;">
+      </div>
+    </div>
+
+    <div class="about-panel" id="panel-ambition">
+      <div class="about-panel-text">
+        <div class="about-panel-eyebrow">Ambition &amp; Values</div>
+        <h2 class="about-panel-title">Nurturing craft, spirit and people.</h2>
+        <p class="about-panel-copy">Our mission is to nurture craftsmanship, an innovative spirit and the creative inspiration of our people — while creating long-term value for every client, partner and community we work with.</p>
+        <p class="about-panel-copy">We believe in the dignity of handwork, the discipline of repetition, and the courage to innovate within a tradition.</p>
+      </div>
+      <div class="about-panel-media">
+        <img src="images/about-ambition.jpg" alt="Studio Kwanza values" loading="lazy" style="object-position:center bottom;">
+      </div>
+    </div>
+
+    <div class="about-panel" id="panel-difference">
+      <div class="about-panel-text">
+        <div class="about-panel-eyebrow">What Makes Us Different?</div>
+        <h2 class="about-panel-title">A singular voice in Kenyan ceramics.</h2>
+        <p class="about-panel-copy">Our work sits at the intersection of editorial luxury, architectural design and artisanal craftsmanship. Each piece is conceived as an object of sculpture as much as a functional vessel.</p>
+        <p class="about-panel-copy">This hybrid discipline — inherited craft, contemporary proportion, and editorial restraint — is what distinguishes Studio Kwanza from conventional pottery.</p>
+      </div>
+      <div class="about-panel-media">
+        <img src="images/about-difference.jpg" alt="Studio Kwanza distinctions" loading="lazy" style="height:auto;object-fit:contain;">
+      </div>
+    </div>
+
+    <div class="about-panel" id="panel-sustainability">
+      <div class="about-panel-text">
+        <div class="about-panel-eyebrow">Collegiality &amp; Sustainability</div>
+        <h2 class="about-panel-title">Craft that honours the earth and each other.</h2>
+        <p class="about-panel-copy">We work with locally sourced natural clay, respectful firing practices, and a collegial studio culture that trains the next generation of Kenyan makers.</p>
+        <p class="about-panel-copy">Sustainability, for us, is not a badge — it is the long life of an object made well, and the continuity of a craft handed down.</p>
+      </div>
+      <div class="about-panel-media">
+        <img src="images/about-sustainability.jpg" alt="Studio Kwanza sustainability" loading="lazy" style="object-position:center 80%;">
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ========== COLLECTIONS (two-stage) ========== -->
+<main id="view-collections" class="page-view">
+
+  <!-- Stage 1 -->
+  <section id="collectionsDiscovery">
+    <div class="collections-intro container">
+      <div class="collections-eyebrow">Studio Kwanza · The Catalogue</div>
+      <h1 class="collections-title">Objects shaped for enduring spaces</h1>
+      <p class="collections-lede">A collection of distinctive clay creations shaped by craftsmanship, material and architectural form.</p>
+    </div>
+
+    <div class="carousel-wrap">
+      <!-- Top controls: progress -->
+      <div class="carousel-controls carousel-controls--top">
+        <div class="carousel-progress"><span id="carouselProgressText">01 / 07</span></div>
+      </div>
+
+      <div class="carousel-stage">
+        <button class="carousel-arrow carousel-arrow--prev" onclick="carouselPrev()" aria-label="Previous"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg></button>
+        <div class="carousel-track" id="collectionTrack">
+        <!-- 01 Big Five -->
+        <article class="carousel-card" data-chapter="bigfive" onclick="openCollection('bigfive')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openCollection('bigfive');}" tabindex="0" role="link">
+          <div class="carousel-media">
+            <img src="images/collection-big-five.jpg" alt="Big Five Collection">
+          </div>
+          <div class="carousel-body">
+            <h3 class="carousel-title">Big Five Collection</h3>
+            <p class="carousel-copy">Five monumental sculptural pieces inspired by the presence and character of the African Big Five.</p>
+          </div>
+        </article>
+
+        <!-- 02 Giza -->
+        <article class="carousel-card" data-chapter="giza" onclick="openCollection('giza')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openCollection('giza');}" tabindex="0" role="link">
+          <div class="carousel-media">
+            <img src="images/collection-giza.jpg" alt="The Iconic Giza">
+          </div>
+          <div class="carousel-body">
+            <h3 class="carousel-title">The Iconic Giza</h3>
+            <p class="carousel-copy">The signature Giza family, distinguished by its monumental proportions and sculptural character.</p>
+          </div>
+        </article>
+
+        <!-- 03 Architectural Pottery -->
+        <article class="carousel-card" data-chapter="pottery" onclick="openCollection('pottery')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openCollection('pottery');}" tabindex="0" role="link">
+          <div class="carousel-media">
+            <img src="images/collection-pottery.jpg" alt="Architectural Pottery">
+          </div>
+          <div class="carousel-body">
+            <h3 class="carousel-title">Architectural Pottery</h3>
+            <p class="carousel-copy">Vessels, planters, urns, basins and architectural forms for distinguished settings.</p>
+          </div>
+        </article>
+
+        <!-- 04 Beadworks -->
+        <article class="carousel-card" data-chapter="beadworks" onclick="openCollection('beadworks')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openCollection('beadworks');}" tabindex="0" role="link">
+          <div class="carousel-media">
+            <img src="images/collection-beadworks.jpg" alt="Beadworks Edition">
+          </div>
+          <div class="carousel-body">
+            <h3 class="carousel-title">Beadworks Edition</h3>
+            <p class="carousel-copy">Decorative ceramic creations distinguished by intricate handmade beadwork.</p>
+          </div>
+        </article>
+
+        <!-- 05 Mila 350 -->
+        <article class="carousel-card" data-chapter="mila" onclick="openCollection('mila')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openCollection('mila');}" tabindex="0" role="link">
+          <div class="carousel-media">
+            <img src="images/collection-mila-350.jpg" alt="Mila 350 Series">
+          </div>
+          <div class="carousel-body">
+            <h3 class="carousel-title">Mila 350 Series</h3>
+            <p class="carousel-copy">A family of disciplined cylindrical forms in different configurations.</p>
+          </div>
+        </article>
+
+        <!-- 06 Lamps -->
+        <article class="carousel-card" data-chapter="lamps" onclick="openCollection('lamps')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openCollection('lamps');}" tabindex="0" role="link">
+          <div class="carousel-media">
+            <img src="images/collection-lamps.jpg" alt="Lamps & Lighting">
+          </div>
+          <div class="carousel-body">
+            <h3 class="carousel-title">Lamps &amp; Lighting</h3>
+            <p class="carousel-copy">Ceramic lighting pieces that introduce material character and atmosphere.</p>
+          </div>
+        </article>
+
+        <!-- 07 Stools -->
+        <article class="carousel-card" data-chapter="stools" onclick="openCollection('stools')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openCollection('stools');}" tabindex="0" role="link">
+          <div class="carousel-media">
+            <img src="images/collection-stools-tables-bench.jpg" alt="Stools, Side Tables &amp; Bench">
+          </div>
+          <div class="carousel-body">
+            <h3 class="carousel-title">Stools, Side Tables &amp; Bench</h3>
+            <p class="carousel-copy">Functional ceramic furniture with sculptural architectural proportions.</p>
+          </div>
+        </article>
+      </div>
+        <button class="carousel-arrow carousel-arrow--next" onclick="carouselNext()" aria-label="Next"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button>
+      </div>
+
+      <!-- Bottom controls: dots centred -->
+      <div class="carousel-controls carousel-controls--bottom">
+        <div class="carousel-dots" id="carouselDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stage 2 -->
+  <section class="collection-view" id="collectionView">
+    <div class="collection-view-head">
+      <div>
+        <button class="collection-back" onclick="closeCollection()">← Back to all collections</button>
+        <div class="collection-title-block">
+          <h2 id="collectionTitle">Collection</h2>
+          <p id="collectionLede">Model overview.</p>
+        </div>
+      </div>
+    </div>
+    <div class="products-grid" id="productsGrid">
+<div class="product-card" data-chapter="bigfive">
+            <div class="product-img-box">
+              <img src="images/collection-big-five.jpg" alt="Big Five I · The Elephant (Tembo)" loading="lazy">
+              <span class="product-category-tag">Big Five Collection</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Big Five I · The Elephant (Tembo)</h3>
+              <div class="product-silhouette">Monumental Amphora</div>
+              <p class="product-desc">Grand monumental silhouette with hand-engraved striations reflecting majestic presence and strength.</p>
+              <div class="product-meta-specs">
+                <span>H: 1400mm · Ø: 980mm · 145kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Big Five I · The Elephant (Tembo)')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="product-card" data-chapter="bigfive">
+            <div class="product-img-box">
+              <img src="images/product-big-five-rhino.jpg" alt="Big Five II · The Rhino (Kifaru)" loading="lazy">
+              <span class="product-category-tag">Big Five Collection</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Big Five II · The Rhino (Kifaru)</h3>
+              <div class="product-silhouette">Textured Basin</div>
+              <p class="product-desc">Armored texture with pit-fired tonal variations, engineered for expansive outdoor courtyards.</p>
+              <div class="product-meta-specs">
+                <span>H: 680mm · Ø: 1100mm · 120kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Big Five II · The Rhino (Kifaru)')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="product-card" data-chapter="bigfive">
+            <div class="product-img-box">
+              <img src="images/product-big-five-lion.jpg" alt="Big Five III · The Lion (Simba)" loading="lazy">
+              <span class="product-category-tag">Big Five Collection</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Big Five III · The Lion (Simba)</h3>
+              <div class="product-silhouette">Majestic Vessel</div>
+              <p class="product-desc">Proud architectural form with warm terracotta clay body and regal proportions framing grand portals.</p>
+              <div class="product-meta-specs">
+                <span>H: 1250mm · Ø: 750mm · 110kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Big Five III · The Lion (Simba)')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="product-card" data-chapter="bigfive">
+            <div class="product-img-box">
+              <img src="images/product-big-five-buffalo.jpg" alt="Big Five IV · The Buffalo (Nyati)" loading="lazy">
+              <span class="product-category-tag">Big Five Collection</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Big Five IV · The Buffalo (Nyati)</h3>
+              <div class="product-silhouette">Grounded Monolith</div>
+              <p class="product-desc">Broad-shouldered, grounded ceramic monolith celebrating natural density and indestructible presence.</p>
+              <div class="product-meta-specs">
+                <span>H: 950mm · Ø: 920mm · 135kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Big Five IV · The Buffalo (Nyati)')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="product-card" data-chapter="bigfive">
+            <div class="product-img-box">
+              <img src="images/product-big-five-leopard.png" alt="Big Five V · The Leopard (Chui)" loading="lazy">
+              <span class="product-category-tag">Big Five Collection</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Big Five V · The Leopard (Chui)</h3>
+              <div class="product-silhouette">Graceful Column</div>
+              <p class="product-desc">Tapered elegant silhouette with delicate artisan stippling and micro-textured slip.</p>
+              <div class="product-meta-specs">
+                <span>H: 1350mm · Ø: 580mm · 85kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Big Five V · The Leopard (Chui)')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="product-card" data-chapter="giza">
+            <div class="product-img-box">
+              <img src="images/collection-pottery.jpg" alt="Giza Grand Amphora (Legacy Edition)" loading="lazy">
+              <span class="product-category-tag">The Iconic Giza</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Giza Grand Amphora (Legacy Edition)</h3>
+              <div class="product-silhouette">Classic Amphora</div>
+              <p class="product-desc">The iconic centerpiece of our studio. An expression of rare craftsmanship and lifetime legacy.</p>
+              <div class="product-meta-specs">
+                <span>H: 1500mm · Ø: 820mm · 130kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Giza Grand Amphora (Legacy Edition)')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="product-card" data-chapter="giza">
+            <div class="product-img-box">
+              <img src="images/collection-giza.jpg" alt="Giza Oval Vessel" loading="lazy">
+              <span class="product-category-tag">The Iconic Giza</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Giza Oval Vessel</h3>
+              <div class="product-silhouette">Sculptural Ellipse</div>
+              <p class="product-desc">Curved elliptical geometry with pure natural clay finish, designed for reflective water pools.</p>
+              <div class="product-meta-specs">
+                <span>H: 850mm · Ø: 960mm · 95kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Giza Oval Vessel')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="product-card" data-chapter="giza">
+            <div class="product-img-box">
+              <img src="images/product-giza-tapered-basin.jpg" alt="Giza Tapered Basin" loading="lazy">
+              <span class="product-category-tag">The Iconic Giza</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Giza Tapered Basin</h3>
+              <div class="product-silhouette">Low Architectural Basin</div>
+              <p class="product-desc">Wide-brimmed basin embodying timeless restraint, ideal for low focal botanical compositions.</p>
+              <div class="product-meta-specs">
+                <span>H: 520mm · Ø: 1200mm · 115kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Giza Tapered Basin')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="product-card" data-chapter="giza">
+            <div class="product-img-box">
+              <img src="images/product-giza-monolith-column.jpg" alt="Giza Monolith Column" loading="lazy">
+              <span class="product-category-tag">The Iconic Giza</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Giza Monolith Column</h3>
+              <div class="product-silhouette">Vertical Totem</div>
+              <p class="product-desc">Fluted tall ceramic column establishing vertical cadence in high-ceiling lobbies and loggias.</p>
+              <div class="product-meta-specs">
+                <span>H: 1750mm · Ø: 480mm · 140kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Giza Monolith Column')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="product-card" data-chapter="pottery">
+            <div class="product-img-box">
+              <img src="images/product-kinna-basin.jpg" alt="Kinna Basin" loading="lazy">
+              <span class="product-category-tag">Architectural Pottery</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Kinna Basin</h3>
+              <div class="product-silhouette">Trapped Basin</div>
+              <p class="product-desc">Grounded proportions designed for expansive botanical compositions or tranquil water surfaces.</p>
+              <div class="product-meta-specs">
+                <span>H: 580mm · Ø: 1050mm · 92kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Kinna Basin')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="product-card" data-chapter="pottery">
+            <div class="product-img-box">
+              <img src="images/collection-pottery.jpg" alt="Wamba Column" loading="lazy">
+              <span class="product-category-tag">Architectural Pottery</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Wamba Column</h3>
+              <div class="product-silhouette">Cylindrical Column</div>
+              <p class="product-desc">Pure cylindrical architectural presence. Provides vertical punctuation against glass and stone.</p>
+              <div class="product-meta-specs">
+                <span>H: 1300mm · Ø: 550mm · 88kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Wamba Column')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="product-card" data-chapter="pottery">
+            <div class="product-img-box">
+              <img src="images/product-giza-monolith-column.jpg" alt="Sera Planter" loading="lazy">
+              <span class="product-category-tag">Architectural Pottery</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Sera Planter</h3>
+              <div class="product-silhouette">Subtle Taper</div>
+              <p class="product-desc">Refined soft taper with crisp lip detail, complementing minimalist indoor and outdoor settings.</p>
+              <div class="product-meta-specs">
+                <span>H: 900mm · Ø: 680mm · 74kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Sera Planter')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="product-card" data-chapter="pottery">
+            <div class="product-img-box">
+              <img src="images/product-giza-tapered-basin.jpg" alt="Shaba Urn" loading="lazy">
+              <span class="product-category-tag">Architectural Pottery</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Shaba Urn</h3>
+              <div class="product-silhouette">Swelling Urn</div>
+              <p class="product-desc">Sensuous swelling profile inspired by classical grain stores, anchoring intimate outdoor alcoves.</p>
+              <div class="product-meta-specs">
+                <span>H: 1100mm · Ø: 780mm · 82kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Shaba Urn')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="product-card" data-chapter="pottery">
+            <div class="product-img-box">
+              <img src="images/collection-giza.jpg" alt="Maua Amphora" loading="lazy">
+              <span class="product-category-tag">Architectural Pottery</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Maua Amphora</h3>
+              <div class="product-silhouette">Spherical Amphora</div>
+              <p class="product-desc">An enveloping rounded silhouette radiating quiet harmony. Pairs impeccably framing entrances.</p>
+              <div class="product-meta-specs">
+                <span>H: 920mm · Ø: 840mm · 79kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Maua Amphora')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="product-card" data-chapter="pottery">
+            <div class="product-img-box">
+              <img src="images/product-kora-taper.jpg" alt="Kora Taper" loading="lazy">
+              <span class="product-category-tag">Architectural Pottery</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Kora Taper</h3>
+              <div class="product-silhouette">Sharp Taper</div>
+              <p class="product-desc">Clean conical taper creating rhythmic alignment across expansive terrace balustrades.</p>
+              <div class="product-meta-specs">
+                <span>H: 1150mm · Ø: 620mm · 80kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Kora Taper')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="product-card" data-chapter="pottery">
+            <div class="product-img-box">
+              <img src="images/product-chooka-taper.jpg" alt="Chooka Taper" loading="lazy">
+              <span class="product-category-tag">Architectural Pottery</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Chooka Taper</h3>
+              <div class="product-silhouette">Flagship Taper</div>
+              <p class="product-desc">Our definitive architectural planter. Precise proportion engineered for specimen trees.</p>
+              <div class="product-meta-specs">
+                <span>H: 1200mm · Ø: 760mm · 94kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Chooka Taper')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="product-card" data-chapter="pottery">
+            <div class="product-img-box">
+              <img src="images/collection-giza.jpg" alt="Choba Basin" loading="lazy">
+              <span class="product-category-tag">Architectural Pottery</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Choba Basin</h3>
+              <div class="product-silhouette">Low Flared Basin</div>
+              <p class="product-desc">Low-slung flared rim allowing water or low plantings to dialogue directly with the floor plane.</p>
+              <div class="product-meta-specs">
+                <span>H: 420mm · Ø: 980mm · 68kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Choba Basin')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="product-card" data-chapter="pottery">
+            <div class="product-img-box">
+              <img src="images/collection-beadworks.jpg" alt="Allia Vessel" loading="lazy">
+              <span class="product-category-tag">Architectural Pottery</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Allia Vessel</h3>
+              <div class="product-silhouette">Narrow-Neck Amphora</div>
+              <p class="product-desc">Gracefully attenuated neck and generous body, inspired by archaic oil and wine vessels.</p>
+              <div class="product-meta-specs">
+                <span>H: 1280mm · Ø: 710mm · 86kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Allia Vessel')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="product-card" data-chapter="pottery">
+            <div class="product-img-box">
+              <img src="images/product-dolia-jar.jpg" alt="Dolia Jar" loading="lazy">
+              <span class="product-category-tag">Architectural Pottery</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Dolia Jar</h3>
+              <div class="product-silhouette">Heavy-Shoulder Jar</div>
+              <p class="product-desc">High, pronounced shoulder and substantial presence conveying enduring permanence.</p>
+              <div class="product-meta-specs">
+                <span>H: 1050mm · Ø: 890mm · 98kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Dolia Jar')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="product-card" data-chapter="pottery" data-chapters="pottery mila">
+            <div class="product-img-box">
+              <img src="images/collection-mila-350.jpg" alt="Mila Planter" loading="lazy">
+              <span class="product-category-tag">Architectural Pottery</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Mila Planter</h3>
+              <div class="product-silhouette">Straight Cylinder</div>
+              <p class="product-desc">Uncompromising straight-walled cylinder for pure architectural geometry.</p>
+              <div class="product-meta-specs">
+                <span>H: 950mm · Ø: 600mm · 72kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Mila Planter')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="product-card" data-chapter="pottery">
+            <div class="product-img-box">
+              <img src="images/product-kinna-basin.jpg" alt="Olkaria Basin" loading="lazy">
+              <span class="product-category-tag">Architectural Pottery</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Olkaria Basin</h3>
+              <div class="product-silhouette">Rough-Cast Basin</div>
+              <p class="product-desc">Geothermal textured surface with hand-scraped natural slip finish.</p>
+              <div class="product-meta-specs">
+                <span>H: 480mm · Ø: 1120mm · 104kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Olkaria Basin')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="product-card" data-chapter="pottery">
+            <div class="product-img-box">
+              <img src="images/collection-pottery.jpg" alt="Mara Grand Amphora" loading="lazy">
+              <span class="product-category-tag">Architectural Pottery</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Mara Grand Amphora</h3>
+              <div class="product-silhouette">Horizon Amphora</div>
+              <p class="product-desc">Expansive curvature framing open skies and endless horizon views.</p>
+              <div class="product-meta-specs">
+                <span>H: 1450mm · Ø: 860mm · 128kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Mara Grand Amphora')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="product-card" data-chapter="pottery">
+            <div class="product-img-box">
+              <img src="images/product-giza-tapered-basin.jpg" alt="Turkana Pedestal" loading="lazy">
+              <span class="product-category-tag">Architectural Pottery</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Turkana Pedestal</h3>
+              <div class="product-silhouette">Architectural Riser</div>
+              <p class="product-desc">Solid ceramic plinth designed to elevate key vessels or stand as an austere sculptural block.</p>
+              <div class="product-meta-specs">
+                <span>H: 750mm · 500x500mm · 82kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Turkana Pedestal')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="product-card" data-chapter="beadworks" data-chapters="beadworks mila">
+            <div class="product-img-box">
+              <img src="images/product-mila-350l-beaded.jpg" alt="Mila 350L (Beaded Edition)" loading="lazy">
+              <span class="product-category-tag">Beadworks Edition</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Mila 350L (Beaded Edition)</h3>
+              <div class="product-silhouette">Beaded Collar Vessel</div>
+              <p class="product-desc">Numbered edition featuring over 3,000 hand-rolled, pit-fired ceramic micro-beads draped across the rim.</p>
+              <div class="product-meta-specs">
+                <span>H: 950mm · Ø: 620mm · 84kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Mila 350L (Beaded Edition)')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="product-card" data-chapter="beadworks">
+            <div class="product-img-box">
+              <img src="images/product-allia-beaded.jpg" alt="Allia Beaded Amphora" loading="lazy">
+              <span class="product-category-tag">Beadworks Edition</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Allia Beaded Amphora</h3>
+              <div class="product-silhouette">Cascading Beadwork</div>
+              <p class="product-desc">Intricate beaded mesh woven by master artisans, contrasting ceramic texture with delicate detail.</p>
+              <div class="product-meta-specs">
+                <span>H: 1280mm · Ø: 710mm · 90kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Allia Beaded Amphora')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="product-card" data-chapter="beadworks">
+            <div class="product-img-box">
+              <img src="images/product-kinna-beaded.jpg" alt="Kinna Beaded Basin" loading="lazy">
+              <span class="product-category-tag">Beadworks Edition</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Kinna Beaded Basin</h3>
+              <div class="product-silhouette">Embroidered Rim Basin</div>
+              <p class="product-desc">Concentric ceramic bead strings fired at low temperature, celebrating tactile heritage.</p>
+              <div class="product-meta-specs">
+                <span>H: 580mm · Ø: 1050mm · 96kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Kinna Beaded Basin')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="product-card" data-chapter="beadworks">
+            <div class="product-img-box">
+              <img src="images/product-shaba-beaded.jpg" alt="Shaba Beaded Neck Vessel" loading="lazy">
+              <span class="product-category-tag">Beadworks Edition</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Shaba Beaded Neck Vessel</h3>
+              <div class="product-silhouette">Jeweled Collar Urn</div>
+              <p class="product-desc">Artisan ceremonial collar using micro-terracotta beads in earth tone gradations.</p>
+              <div class="product-meta-specs">
+                <span>H: 1100mm · Ø: 780mm · 88kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Shaba Beaded Neck Vessel')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="product-card" data-chapter="beadworks">
+            <div class="product-img-box">
+              <img src="images/product-giza-beaded.jpg" alt="Giza Beaded Heritage Edition" loading="lazy">
+              <span class="product-category-tag">Beadworks Edition</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Giza Beaded Heritage Edition</h3>
+              <div class="product-silhouette">Masterwork Beaded Giza</div>
+              <p class="product-desc">Our highest level of artisan embellishment. A true collector piece uniting pottery and bead craft.</p>
+              <div class="product-meta-specs">
+                <span>H: 1500mm · Ø: 820mm · 140kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Giza Beaded Heritage Edition')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="product-card" data-chapter="mila">
+            <div class="product-img-box">
+              <img src="images/collection-mila-350.jpg" alt="Mila 350 Standard" loading="lazy">
+              <span class="product-category-tag">Mila 350 Series</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Mila 350 Standard</h3>
+              <div class="product-silhouette">Architectural Cylinder</div>
+              <p class="product-desc">The benchmark 350mm diameter cylinder. Disciplined lines meeting botanical vigor.</p>
+              <div class="product-meta-specs">
+                <span>H: 750mm · Ø: 350mm · 38kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Mila 350 Standard')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="product-card" data-chapter="mila">
+            <div class="product-img-box">
+              <img src="images/product-mila-350-deep.jpg" alt="Mila 350 Deep" loading="lazy">
+              <span class="product-category-tag">Mila 350 Series</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Mila 350 Deep</h3>
+              <div class="product-silhouette">Deep Volume Cylinder</div>
+              <p class="product-desc">Extended vertical chamber designed for deep root-ball palms and specimen trees.</p>
+              <div class="product-meta-specs">
+                <span>H: 1100mm · Ø: 350mm · 56kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Mila 350 Deep')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="product-card" data-chapter="mila">
+            <div class="product-img-box">
+              <img src="images/collection-mila-350.jpg" alt="Mila 350 Fluted" loading="lazy">
+              <span class="product-category-tag">Mila 350 Series</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Mila 350 Fluted</h3>
+              <div class="product-silhouette">Fluted Cylinder</div>
+              <p class="product-desc">Vertical ribbing creating dynamic light and shadow gradients along the exterior curvature.</p>
+              <div class="product-meta-specs">
+                <span>H: 850mm · Ø: 350mm · 44kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Mila 350 Fluted')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="product-card" data-chapter="mila">
+            <div class="product-img-box">
+              <img src="images/product-mila-350-deep.jpg" alt="Mila 350 Low Bowl" loading="lazy">
+              <span class="product-category-tag">Mila 350 Series</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Mila 350 Low Bowl</h3>
+              <div class="product-silhouette">Shallow Cylinder</div>
+              <p class="product-desc">Low-profile architectural dish designed for consoles, credenzas, and low coffee tables.</p>
+              <div class="product-meta-specs">
+                <span>H: 260mm · Ø: 350mm · 22kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Mila 350 Low Bowl')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="product-card" data-chapter="lamps">
+            <div class="product-img-box">
+              <img src="images/collection-lamps.jpg" alt="Samburu Pendant Lamp" loading="lazy">
+              <span class="product-category-tag">Lamps & Lighting</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Samburu Pendant Lamp</h3>
+              <div class="product-silhouette">Suspended Ceramic Shade</div>
+              <p class="product-desc">Hand-thrown ceramic pendant casting warm down-light and earthy ambient warmth.</p>
+              <div class="product-meta-specs">
+                <span>H: 380mm · Ø: 420mm · 12kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Samburu Pendant Lamp')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="product-card" data-chapter="lamps">
+            <div class="product-img-box">
+              <img src="images/product-tsavo-lamp.jpg" alt="Tsavo Terracotta Table Lamp" loading="lazy">
+              <span class="product-category-tag">Lamps & Lighting</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Tsavo Terracotta Table Lamp</h3>
+              <div class="product-silhouette">Solid Ceramic Base</div>
+              <p class="product-desc">Turned terracotta base paired with natural linen shade, wired for international voltage.</p>
+              <div class="product-meta-specs">
+                <span>H: 620mm · Ø: 380mm · 16kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Tsavo Terracotta Table Lamp')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="product-card" data-chapter="lamps">
+            <div class="product-img-box">
+              <img src="images/product-naivasha-lamp.jpg" alt="Naivasha Fluted Floor Lamp" loading="lazy">
+              <span class="product-category-tag">Lamps & Lighting</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Naivasha Fluted Floor Lamp</h3>
+              <div class="product-silhouette">Ceramic Monolith Light</div>
+              <p class="product-desc">Architectural ceramic column with integrated upward indirect illumination.</p>
+              <div class="product-meta-specs">
+                <span>H: 1450mm · Ø: 320mm · 48kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Naivasha Fluted Floor Lamp')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="product-card" data-chapter="lamps">
+            <div class="product-img-box">
+              <img src="images/product-omo-lantern.jpg" alt="Omo Perforated Lantern" loading="lazy">
+              <span class="product-category-tag">Lamps & Lighting</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Omo Perforated Lantern</h3>
+              <div class="product-silhouette">Perforated Ambient Lamp</div>
+              <p class="product-desc">Delicately pierced clay body casting intricate starlight shadow patterns across terrace walls.</p>
+              <div class="product-meta-specs">
+                <span>H: 480mm · Ø: 300mm · 14kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Omo Perforated Lantern')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="product-card" data-chapter="lamps">
+            <div class="product-img-box">
+              <img src="images/product-amboseli-dome.jpg" alt="Amboseli Dome Light" loading="lazy">
+              <span class="product-category-tag">Lamps & Lighting</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Amboseli Dome Light</h3>
+              <div class="product-silhouette">Shallow Dome Shade</div>
+              <p class="product-desc">Expansive terracotta dome with burnished interior for opulent warm reflection.</p>
+              <div class="product-meta-specs">
+                <span>H: 300mm · Ø: 600mm · 18kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Amboseli Dome Light')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="product-card" data-chapter="stools">
+            <div class="product-img-box">
+              <img src="images/product-baringo-stool.jpg" alt="Baringo Architectural Stool" loading="lazy">
+              <span class="product-category-tag">Stools, Side Tables &amp; Bench</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Baringo Architectural Stool</h3>
+              <div class="product-silhouette">Solid Ceramic Stool</div>
+              <p class="product-desc">Sculptural seating and accent table hand-built from dense clay body. Indoors or outdoors.</p>
+              <div class="product-meta-specs">
+                <span>H: 450mm · Ø: 380mm · 32kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Baringo Architectural Stool')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="product-card" data-chapter="stools">
+            <div class="product-img-box">
+              <img src="images/collection-stools-tables-bench.jpg" alt="Lamu Turned Side Table" loading="lazy">
+              <span class="product-category-tag">Stools, Side Tables &amp; Bench</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Lamu Turned Side Table</h3>
+              <div class="product-silhouette">Hand-Turned Table</div>
+              <p class="product-desc">Gracefully curved waist and flat top, functional as bedside table or cocktail stool.</p>
+              <div class="product-meta-specs">
+                <span>H: 500mm · Ø: 420mm · 36kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Lamu Turned Side Table')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="product-card" data-chapter="stools">
+            <div class="product-img-box">
+              <img src="images/product-solio-stool.jpg" alt="Solio Hourglass Ceramic Stool" loading="lazy">
+              <span class="product-category-tag">Stools, Side Tables &amp; Bench</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Solio Hourglass Ceramic Stool</h3>
+              <div class="product-silhouette">Hourglass Silhouette</div>
+              <p class="product-desc">Symmetrical architectural hourglass with tactile textured slip and natural terracotta tone.</p>
+              <div class="product-meta-specs">
+                <span>H: 460mm · Ø: 360mm · 30kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Solio Hourglass Ceramic Stool')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="product-card" data-chapter="stools">
+            <div class="product-img-box">
+              <img src="images/product-baringo-stool.jpg" alt="Chyulu Monolith Side Table" loading="lazy">
+              <span class="product-category-tag">Stools, Side Tables &amp; Bench</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Chyulu Monolith Side Table</h3>
+              <div class="product-silhouette">Monolith Block</div>
+              <p class="product-desc">Substantial geometric block celebrating the elemental mass and sheer weight of natural clay.</p>
+              <div class="product-meta-specs">
+                <span>H: 480mm · 400x400mm · 45kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Chyulu Monolith Side Table')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="product-card" data-chapter="stools">
+            <div class="product-img-box">
+              <img src="images/collection-stools-tables-bench.jpg" alt="Bogoria Fluted Drum Stool" loading="lazy">
+              <span class="product-category-tag">Stools, Side Tables &amp; Bench</span>
+            </div>
+            <div class="product-details">
+              <h3 class="product-title">Bogoria Fluted Drum Stool</h3>
+              <div class="product-silhouette">Fluted Drum</div>
+              <p class="product-desc">Continuous vertical fluting with hand-burnished satin surface. Water-resistant and durable.</p>
+              <div class="product-meta-specs">
+                <span>H: 450mm · Ø: 400mm · 34kg</span>
+                <span>Natural Clay</span>
+              </div>
+              <button onclick="openModal('Bogoria Fluted Drum Stool')" class="btn-card-spec">
+                <span>Request Spec & CAD</span>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+    </div>
+  </section>
+</main>
+
+<!-- ========== CONTACT ========== -->
+<main id="view-contact" class="page-view">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info-col">
+        <div class="contact-eyebrow">Studio Kwanza · Atelier</div>
+        <h1 class="contact-title">Begin a conversation with the studio.</h1>
+        <p class="contact-copy">For trade enquiries, architectural specifications, CAD files, and bespoke commissions, our atelier responds within two working days.</p>
+        <div style="border-top:1px solid var(--border-subtle);padding-top:24px;display:flex;flex-direction:column;gap:16px;">
+          <div><div class="contact-eyebrow" style="margin-bottom:4px;">Atelier</div><div>Nairobi, Kenya</div></div>
+          <div><div class="contact-eyebrow" style="margin-bottom:4px;">Enquiries</div><div><a href="mailto:studio@kwanza.com">studio@kwanza.com</a></div></div>
+        </div>
+      </div>
+      <div class="contact-form-box">
+        <div class="form-group"><label class="form-label">Name</label><input class="form-input" type="text"></div>
+        <div class="form-group"><label class="form-label">Email</label><input class="form-input" type="email"></div>
+        <div class="form-group"><label class="form-label">Message</label><textarea class="form-textarea" rows="5"></textarea></div>
+        <button class="btn-primary" onclick="showToast('Enquiry submitted — the atelier will respond shortly.')">Send Enquiry ↗</button>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo-title">Studio Kwanza</div>
+        <p class="footer-tagline">Where function follows form. Ceramic vessels, architectural planters, and sculptural objects for distinguished properties and contemporary spaces.</p>
+      </div>
+      <div>
+        <div class="footer-col-title">Explore</div>
+        <div class="footer-nav-list">
+          <a href="#home" onclick="switchView('home')">Home</a>
+          <a href="#collections" onclick="switchView('collections')">Collections</a>
+          <a href="#about" onclick="switchView('about')">About Us</a>
+          <a href="#contact" onclick="switchView('contact')">Contact &amp; Atelier</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Studio</div>
+        <div class="footer-nav-list">
+          <a href="#spec" onclick="openModal('Architectural Spec & CAD Catalog')">Trade &amp; Spec</a>
+          <a href="mailto:studio@kwanza.com">studio@kwanza.com</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© Studio Kwanza · All Rights Reserved</span>
+    </div>
+  </div>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="specModal" onclick="if(event.target===this) closeModal();">
+  <div class="modal-card">
+    <span class="modal-close-btn" onclick="closeModal()">×</span>
+    <div class="modal-eyebrow">Trade &amp; Specification</div>
+    <div class="modal-title" id="modalTitle">Request Spec &amp; CAD</div>
+    <div class="form-group"><label class="form-label">Name</label><input class="form-input" type="text"></div>
+    <div class="form-group"><label class="form-label">Email</label><input class="form-input" type="email"></div>
+    <div class="form-group"><label class="form-label">Project / Request</label><textarea class="form-textarea" rows="4"></textarea></div>
+    <button class="btn-modal-submit" onclick="showToast('Request submitted — the atelier will respond shortly.'); closeModal();">Submit Request ↗</button>
+  </div>
+</div>
+
+<div class="toast-box" id="toast">Saved</div>
+
+<script src="js/main.js"></script>
+
+</body>
+</html>
