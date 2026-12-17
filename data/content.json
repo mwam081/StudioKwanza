@@ -42,22 +42,22 @@
         "key": "story",
         "title": "Our Story",
         "cardCopy": "A family-owned, artisanal and innovative Kenyan pottery studio designing timeless clay pieces that preserve our heritage.",
-        "cardImage": "images/about-story.jpg",
+        "cardImage": "images/about-story-1.jpeg",
         "panelEyebrow": "Our Story",
         "panelTitle": "Driven by craftsmanship & creativity.",
         "panelParagraph1": "Studio Kwanza is a family-owned, artisanal and innovative Kenyan pottery studio. We design timeless and durable clay pieces that preserve our unique heritage, developing exceptional skills and producing objects intended to last for generations.",
         "panelParagraph2": "Every vessel that leaves the atelier carries the hand of its maker — the rhythm of the wheel, the warmth of the kiln, and the living memory of the earth it came from.",
-        "panelImage": "images/about-story.jpg"
+        "panelImage": "images/about-story.jpeg"
       },
       {
         "key": "space",
         "title": "We Craft the Space",
         "cardCopy": "Exceptional clay pieces shaped for memorable experiences in courtyards, lobbies, terraces, gardens and interiors.",
-        "cardImage": "images/about-space.jpg",
+        "cardImage": "images/about-space.jpeg",
         "panelTitle": "We Craft the Space",
         "panelParagraph1": "Studio Kwanza does not simply produce pots. We create exceptional clay pieces intended to shape memorable experiences in sophisticated spaces — courtyards, lobbies, terraces, gardens and interiors designed with intention.",
         "panelParagraph2": "The relationship between object and environment is central to our practice: proportion, material, and architectural gesture working as one.",
-        "panelImage": "images/about-space.jpg"
+        "panelImage": "images/about-space-1.jpeg"
       },
       {
         "key": "ambition",
@@ -74,23 +74,23 @@
         "key": "difference",
         "title": "What Makes Us Different?",
         "cardCopy": "Where editorial luxury, architectural design and artisanal craftsmanship meet.",
-        "cardImage": "images/about-difference.jpg",
+        "cardImage": "images/about-difference.jpeg",
         "panelEyebrow": "What Makes Us Different?",
         "panelTitle": "A singular voice in Kenyan ceramics.",
         "panelParagraph1": "Our work sits at the intersection of editorial luxury, architectural design and artisanal craftsmanship. Each piece is conceived as an object of sculpture as much as a functional vessel.",
         "panelParagraph2": "This hybrid discipline — inherited craft, contemporary proportion, and editorial restraint — is what distinguishes Studio Kwanza from conventional pottery.",
-        "panelImage": "images/about-difference.jpg"
+        "panelImage": "images/about-difference-1.jpeg"
       },
       {
         "key": "sustainability",
         "title": "Collegiality & Sustainability",
         "cardCopy": "Locally sourced clay, respectful firing practices and a collegial studio culture.",
-        "cardImage": "images/about-sustainability.jpg",
+        "cardImage": "images/about-sustainability.jpeg",
         "panelEyebrow": "Collegiality & Sustainability",
         "panelTitle": "Craft that honours the earth and each other.",
         "panelParagraph1": "We work with locally sourced natural clay, respectful firing practices, and a collegial studio culture that trains the next generation of Kenyan makers.",
         "panelParagraph2": "Sustainability, for us, is not a badge — it is the long life of an object made well, and the continuity of a craft handed down.",
-        "panelImage": "images/about-sustainability.jpg"
+        "panelImage": "images/about-sustainability-1.jpeg"
       }
     ]
   },
